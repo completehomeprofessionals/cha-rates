@@ -7,27 +7,27 @@
   "usda": "OBMMIUSDA30YF"
  },
  "current": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "rate": {
-   "conv": 7.179,
-   "fha": 6.939,
-   "va": 6.812,
-   "usda": 6.928
+   "conv": 7.204,
+   "fha": 6.945,
+   "va": 6.848,
+   "usda": 7.022
   },
   "monthAgo": {
-   "conv": 7.258,
-   "fha": 7.014,
-   "va": 6.887,
-   "usda": 7.15
+   "conv": 7.205,
+   "fha": 7.054,
+   "va": 6.901,
+   "usda": 7.081
   },
   "yearAgo": {
-   "conv": 6.162,
-   "fha": 6.049,
-   "va": 5.774,
-   "usda": 5.968
+   "conv": 6.174,
+   "fha": 6.122,
+   "va": 5.826,
+   "usda": 5.914
   },
-  "monthAgoDate": "2026-11-18",
-  "yearAgoDate": "2025-12-18"
+  "monthAgoDate": "2026-11-20",
+  "yearAgoDate": "2025-12-19"
  },
  "monthly": [
   [
